@@ -144782,6 +144782,14 @@
         "notes": "Both restrict advertising directed at children in digital/AI contexts, but this rule prohibits product advertising during chat conversations with a child user of a companion chatbot, while the California S 867 rule addresses advertising embedded in connected toys.",
         "instrument_binding": false,
         "instrument_type": "bill"
+      },
+      {
+        "law_id": "us-ny-s9408-2026",
+        "relationship": "agrees",
+        "citation": "Gen. Bus. Law § 1801 (Art. 48)",
+        "notes": "Enacted New York ban on manufacturing, exchanging, holding for sale, distributing, or selling any 'chatbot toy' (children's toy, per 15 U.S.C. § 2057c(g), with an embedded or integrated AI companion as defined in GBL § 1700) in the state; extends to agents, affiliates and subsidiaries and covers distribution, unlike the California bill's retailer-focused wording.",
+        "instrument_binding": true,
+        "instrument_type": "statute"
       }
     ]
   },
@@ -144818,6 +144826,14 @@
         "notes": "California A 1064 — Leading Ethical AI Development (LEAD) for Kids Act (California) proposed this rule but the bill was vetoed — negative premise.",
         "instrument_binding": false,
         "instrument_type": "bill"
+      },
+      {
+        "law_id": "us-ny-s9408-2026",
+        "relationship": "similar",
+        "citation": "Section 2 (effective-date clause)",
+        "notes": "New York's chatbot-toy ban is likewise a temporary moratorium, but it runs for a rolling five years from its 2027-02-22 effective date (repeal ~2032) rather than ending on a fixed calendar date.",
+        "instrument_binding": true,
+        "instrument_type": "statute"
       }
     ]
   },
@@ -267947,6 +267963,14 @@
         "notes": "West Virginia H 4496 — Artificial Intelligence (West Virginia) proposed this rule but the bill was failed — negative premise.",
         "instrument_binding": false,
         "instrument_type": "bill"
+      },
+      {
+        "law_id": "us-ny-s9408-2026",
+        "relationship": "similar",
+        "citation": "Gen. Bus. Law § 1802",
+        "notes": "The New York Attorney General may sue for an injunction and civil penalties of up to $15,000 per day for each chatbot-toy violation, with no proof of injury required and preliminary relief under CPLR Art. 63; the penalty is per day rather than a flat amount per violation.",
+        "instrument_binding": true,
+        "instrument_type": "statute"
       }
     ]
   },

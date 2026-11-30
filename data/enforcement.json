@@ -414,5 +414,18 @@
     "outcome": "Lawsuit filed (pending)",
     "summary": "Oregon Attorney General Dan Rayfield sued the operators of X and its Grok AI assistant, alleging they promoted Grok as safe while its image and video tools produced sexualized images of people without consent, including apparent CSAM. The complaint cites an estimate of about 3 million sexualized images posted on X over roughly ten days around the turn of 2026. The action runs in parallel with a similar Virginia suit.",
     "source_url": "https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-takes-legal-action-against-grok-for-failing-to-block-child-exploitation/"
+  },
+  {
+    "id": "enf-ccpa-characterai-2026",
+    "law_id": "us-ca-ccpa-cpra-2018",
+    "law_short_name": "CCPA, COPPA and state unfair/deceptive practices laws",
+    "date": "2026-11-24",
+    "enforcement_body": "Coalition of 42 State Attorneys General, led in announcement by the California Attorney General (U.S. Bankruptcy Court, D. Del., Case No. 26-11603-BLS)",
+    "respondent": "Character Technologies Inc. (Character.AI)",
+    "violation_type": "Proposed bankruptcy auction of AI chatbot users' private chat histories and personal data, including minors' chats, without honoring privacy policies, opt-outs or deletion requests",
+    "amount_usd": null,
+    "outcome": "Objection filed (pending) — asks court to deny the sale terms, reject the lead bidder and its $350,000 break-up fee, and at minimum exclude children's chats and sensitive data",
+    "summary": "A bipartisan coalition of 42 attorneys general objected in Character.AI's Chapter 11 case to the planned December 1, 2026 auction of the chatbot platform and chat histories from more than 21 million U.S. accounts. The states argue bankruptcy does not override children's privacy law, the CCPA and state consumer-protection laws, and that the lead bidder, Smirks and Pangs Acquisition LLC, was formed days before selection and would not be bound by the company's privacy commitments. The sale hearing is set for December 3–4, 2026.",
+    "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns"
   }
 ]
